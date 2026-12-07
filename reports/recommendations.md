@@ -1,14 +1,14 @@
-# Recommendation tracker — as of 2026-11-30
+# Recommendation tracker — as of 2026-12-07
 
 The top pick each week, tracked from the date the screener first recommended it to the latest close. Anchors never reset.
 
 | Ticker | First recommended | Price then | Price now | Change | Days |
 |---|---|---|---|---|---|
-| QLYS | 2026-07-20 | $156.37 | $217.27 | +38.9% | 133 |
-| RNG | 2026-07-27 | $53.70 | $70.54 | +31.4% | 126 |
-| PUBM | 2026-09-28 | $18.60 | $20.70 | +11.3% | 63 |
-| DBX | 2026-11-09 | $34.66 | $35.99 | +3.8% | 21 |
+| QLYS | 2026-07-20 | $156.37 | $233.18 | +49.1% | 140 |
+| RNG | 2026-07-27 | $53.70 | $75.32 | +40.3% | 133 |
+| PUBM | 2026-09-28 | $18.60 | $22.48 | +20.9% | 70 |
+| DBX | 2026-11-09 | $34.66 | $38.34 | +10.6% | 28 |
 
-**Tracked: 4 names. Average change since recommendation: +21.4%** (best +38.9%, worst +3.8%).
+**Tracked: 4 names. Average change since recommendation: +30.2%** (best +49.1%, worst +10.6%).
 
 *Price-only change from the first-recommendation close; not dividend-adjusted. Automated research tracking, not investment advice.*
